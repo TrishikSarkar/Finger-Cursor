@@ -1,0 +1,14 @@
+# Premium macOS Virtual Mouse Dependencies
+numpy>=1.20.0
+opencv-python>=4.5.0
+mediapipe==0.10.14
+pyautogui>=0.9.54
+pillow>=9.3.0
+
+# Native macOS Cocoa/Quartz Events bindings
+pyobjc-core>=9.0
+pyobjc-framework-Quartz>=9.0
+
+# Apple-grade Futuristic UI
+customtkinter>=5.2.0
+

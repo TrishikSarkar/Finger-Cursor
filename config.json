@@ -1,0 +1,23 @@
+{
+    "tracking_enabled": true,
+    "filter_mode": "OneEuro",
+    "sensitivity": 1.2,
+    "acceleration": 1.4,
+    "deadzone": 0.8,
+    "left_threshold": 0.15,
+    "right_threshold": 0.18,
+    "scroll_threshold": 0.16,
+    "one_euro_min_cutoff": 0.8,
+    "one_euro_beta": 0.015,
+    "active_box_x": [
+        0.25,
+        0.75
+    ],
+    "active_box_y": [
+        0.25,
+        0.70
+    ],
+    "dominant_hand": "Right",
+    "detection_confidence": 0.7,
+    "tracking_confidence": 0.7
+}

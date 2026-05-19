@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# macOS
+.DS_Store
+
+# IDEs and Scratch
+.vscode/
+scratch/
+__pycache__/
+*.pyc
